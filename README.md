@@ -1,0 +1,2 @@
+# Dinvbox-whatsapp
+webhook Dinvbox
